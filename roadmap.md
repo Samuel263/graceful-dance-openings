@@ -1,5 +1,5 @@
 # Tareas
-- [ ] Verificar selector de workspace en nuevo chat sin aviso de notificaciones, en ambos temas y pantalla estrecha.
+- [x] Verificar selector de workspace en nuevo chat sin aviso de notificaciones, en ambos temas y pantalla estrecha.
 - [x] Comprobar resaltado discreto, mensajes sin altura vacía y aviso de notificaciones visible y descartable en ambos temas.
 - [x] Conectar Lovable Cloud y habilitar acceso por correo y contraseña.
 - [x] Añadir pantallas de acceso y registro y preparar cumpleaños inicial.

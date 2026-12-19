@@ -292,9 +292,13 @@
   .home-title{font-size:23.5px;line-height:32px;font-weight:400;letter-spacing:-.6px;color:var(--text);text-align:center;padding:0 24px}
   .wspick{border:0;background:transparent;font-family:inherit;max-width:calc(100% - 16px);position:absolute;left:8px;top:-31.5px;height:28px;z-index:1;align-items:center;gap:7px;padding:0 10px;border-radius:14px;color:var(--model);font-size:13px;font-weight:500;letter-spacing:-.25px;cursor:pointer;transition:background-color .16s ease,color .16s ease}
   .wspick svg{flex:none}
-  .wspickName,#wspickName{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  #wspickName{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
   .wspick:focus-visible{outline:1px solid var(--msg-ic);outline-offset:2px}
-  .workspace-menu{min-width:220px;max-width:calc(100vw - 32px);background:var(--panel);color:var(--text);border-color:var(--panel-border)}
+  .workspace-menu{z-index:70;min-width:220px;max-width:calc(100vw - 32px);padding:6px;border:1px solid var(--panel-border);border-radius:12px;background:var(--panel);color:var(--text);box-shadow:0 8px 24px var(--scrim);font-family:inherit;font-size:13px}
+  .workspace-menu>div:first-child{padding:6px 10px;color:var(--muted);font-size:11px}
+  .workspace-menu [role="menuitemradio"]{position:relative;padding:9px 12px 9px 30px;border-radius:7px;cursor:pointer;outline:none}
+  .workspace-menu [role="menuitemradio"]>span:first-child{position:absolute;left:10px;top:50%;transform:translateY(-50%);display:flex;align-items:center}
+  .workspace-menu [role="menuitemradio"] svg{width:8px;height:8px;fill:currentColor}
   .workspace-menu [role="menuitemradio"]:focus{background:var(--hov);color:var(--text)}
   .wspick:hover{background:var(--hov);color:var(--text)}
   .wspick:active{background:var(--hov-press)}

@@ -1,5 +1,6 @@
 import { useEffect, useState, type CSSProperties } from "react";
 import { initializeInterface } from "./chat-interactions";
+import { DropdownMenu, DropdownMenuTrigger, DropdownMenuContent, DropdownMenuRadioGroup, DropdownMenuRadioItem, DropdownMenuLabel } from './ui/dropdown-menu';
 
 import type { ChatSummary, ChatMessage } from '@/lib/chat-rules';
 interface ChatProps {
@@ -115,11 +116,21 @@ function MainPanel(props: ChatProps) {
         <button className="sug" type="button" onClick={e => setDraft(e.currentTarget.textContent ?? "")}><svg viewBox="0 0 24 24"><path d="M8.2 3h7.6l6.2 10.7h-7.6z" fill="#FFC107"></path><path d="M8.2 3 2 13.7l3.8 6.6 6.2-10.7z" fill="#0F9D58"></path><path d="M5.8 20.3h12.4L22 13.7H9.6z" fill="#4285F4"></path></svg><span>{"Prueba una conversación"}</span></button>
         <button className="sug" type="button" onClick={e => setDraft(e.currentTarget.textContent ?? "")}><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3" fill="#2FB67C"></rect><rect x="5" y="8" width="14" height="2" rx="1" fill="#fff" opacity=".95"></rect><rect x="5" y="12" width="9" height="2" rx="1" fill="#fff" opacity=".7"></rect></svg><span>{"¿Cómo funciona esta prueba?"}</span></button>
       </div>
-      <div className="wspick" id="wspick">
+      <DropdownMenu>
+      <DropdownMenuTrigger asChild>
+      <button type="button" className="wspick" id="wspick" aria-label="Seleccionar workspace">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"></path></svg>
-        <span id="wspickName"></span>
+        <span id="wspickName">{props.workspaceName ?? 'Mi workspace'}</span>
         <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><path d="m6 9 6 6 6-6"></path></svg>
-      </div>
+      </button>
+      </DropdownMenuTrigger>
+      <DropdownMenuContent className="workspace-menu" align="start" side="top" sideOffset={8}>
+        <DropdownMenuLabel>Workspace</DropdownMenuLabel>
+        <DropdownMenuRadioGroup value={props.workspaceName ?? 'Mi workspace'}>
+          <DropdownMenuRadioItem value={props.workspaceName ?? 'Mi workspace'}>{props.workspaceName ?? 'Mi workspace'}</DropdownMenuRadioItem>
+        </DropdownMenuRadioGroup>
+      </DropdownMenuContent>
+      </DropdownMenu>
       <button className="a send demo-send" type="button" aria-label="Enviar mensaje" disabled={!draft.trim() || props.pending} onClick={() => void send()}><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></button>
       <div className="notice" id="notice">
         <svg className="nic nic-b" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M10.268 21a2 2 0 0 0 3.464 0"></path><path d="M15 8h6"></path><path d="M18 5v6"></path><path d="M20.002 14.464a9 9 0 0 0 .738.863A1 1 0 0 1 20 17H4a1 1 0 0 1-.74-1.673C4.59 13.956 6 12.499 6 8a6 6 0 0 1 8.75-5.332"></path></svg>

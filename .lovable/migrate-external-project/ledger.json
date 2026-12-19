@@ -1,0 +1,44 @@
+[
+  {
+    "capability": "interface",
+    "source": "Interfaz_Chat_2.html",
+    "outcome": "migrate",
+    "status": "verified",
+    "next_action": "None; verified in browser and React tests"
+  },
+  {
+    "capability": "interaction",
+    "source": "Interfaz_Chat_2.html",
+    "outcome": "migrate",
+    "status": "verified",
+    "next_action": "None; verified in browser and React tests"
+  },
+  {
+    "capability": "animations",
+    "source": "Interfaz_Chat_2.html",
+    "outcome": "enhance",
+    "status": "verified",
+    "next_action": "None; verified in browser and React tests"
+  },
+  {
+    "capability": "external providers",
+    "source": "Interfaz_Chat_2.html",
+    "outcome": "not applicable",
+    "status": "not applicable",
+    "next_action": "Source contains no API calls or service connection"
+  },
+  {
+    "capability": "schema, records, auth, storage, public endpoints, callbacks, webhooks, schedules, secrets, cutover",
+    "source": "Interfaz_Chat_2.html",
+    "outcome": "not applicable",
+    "status": "not applicable",
+    "next_action": "Source is a self-contained interface"
+  },
+  {
+    "capability": "verification",
+    "source": "Interfaz_Chat_2.html",
+    "outcome": "verify",
+    "status": "verified",
+    "next_action": "None; verified in browser and React tests"
+  }
+]

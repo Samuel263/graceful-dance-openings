@@ -1,0 +1,11 @@
+# Tareas
+- [ ] Comprobar que el aviso no se superponga al nombre del espacio en inicio, conversaciones y móvil.
+- [x] Comprobar resaltado discreto, mensajes sin altura vacía y aviso de notificaciones visible y descartable en ambos temas.
+- [x] Conectar Lovable Cloud y habilitar acceso por correo y contraseña.
+- [x] Añadir pantallas de acceso y registro y preparar cumpleaños inicial.
+- [x] Preparar workspace vacío y respuestas programadas sin llamadas a IA real.
+- [x] Verificar pantallas, protección y cierre de sesión con usuarios temporales; 18 pruebas automatizadas.
+- [x] Crear perfiles, workspaces y conversaciones privados y preparar cuentas existentes.
+- [x] Habilitar el formulario de registro y manejar confirmación de correo si corresponde.
+- [x] Comprobar creación automática, cumpleaños, persistencia, orden de mensajes y aislamiento entre dos usuarios temporales.
+- [x] Activar acceso directo sin confirmación de correo, según la elección del usuario.

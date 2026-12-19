@@ -1,4 +1,5 @@
 # Tareas
+- [x] Verificar cuadro sin leyenda inferior y foco suave sin borde contrastante en ambos temas.
 - [x] Corregir cuentas sin espacio personal, restaurar creación automática y comprobar acceso de una cuenta nueva tras recargar.
 - [x] Verificar selector de workspace en nuevo chat sin aviso de notificaciones, en ambos temas y pantalla estrecha.
 - [x] Comprobar resaltado discreto, mensajes sin altura vacía y aviso de notificaciones visible y descartable en ambos temas.

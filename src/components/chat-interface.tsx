@@ -153,7 +153,6 @@ function MainPanel(props: ChatProps) {
       </div>
 
       <textarea className="a ph message-input" aria-label="Mensaje" placeholder="Escribe un mensaje de prueba…" value={draft} maxLength={4000} onChange={e => setDraft(e.target.value)} onKeyDown={e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); void send(); } }} />
-      <div className="demo-label">Modo de prueba · Respuestas programadas</div>
       {props.error && <div className="chat-error" role="alert">{props.error}</div>}
       <div className="a hit" style={{"left": "12px", "top": "56px", "color": "var(--comp-plus)"} as CSSProperties}><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M12.001 4.00101V20.001" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.9"></path><path d="M20.001 12.001L4.00098 12.001" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.9"></path></svg></div>
 
